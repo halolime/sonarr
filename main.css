@@ -1,0 +1,120 @@
+body{
+    margin: 0;
+    margin-bottom: 100px;
+}
+
+.content{
+    width: 50%;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 25px;
+
+}
+
+#myVideo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -100;
+}
+
+input[type=text], select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    resize: vertical;
+    font-family: Inter-Semi;
+}
+
+label{
+    font-family: Inter;
+}
+
+.pricing{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.box{
+    outline: black solid 2px;
+    padding: 20px;
+}
+
+
+
+.topnav{
+    background-color: black;
+    overflow: hidden;
+}
+
+.topnav a{
+    padding: 10px;
+    padding-left: 15px;
+    font-size: 17px;
+    text-align: center;
+    color: #B793C9;
+    font-family: "Inter", sans, serif;
+    text-decoration: none;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+li{
+    font-family: "Inter-Semi", sans-serif;
+    font-size: 18px;
+}
+
+.topnav-links{
+    padding: 20px;
+    float:right;
+    text-align:center;
+}
+
+.bottom_bar{
+    background-color: black;
+    overflow:hidden;
+    display:flex;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.bottom_bar a{
+    font-size: 15px;
+    padding: 20px;
+    color: #F3E7FC;
+    font-family: "Inter";
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url(fonts/Inter_24pt-Bold.ttf) format("truetype");
+}
+
+h1, h2, h3{
+    font-family: "Inter", sans, serif;
+    color: #4D2163;
+}
+
+@font-face {
+    font-family: "Inter-Semi";
+    src: url(fonts/Inter_24pt-Light.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "LEDLIGHT";
+    src: url(fonts/LEDLIGHT.otf) format("opentype");
+}
+p{
+    font-family: "Inter-Semi", sans-serif;
+    font-size: 18px;
+}
